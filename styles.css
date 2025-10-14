@@ -29,6 +29,35 @@ td{
 	border-color: #4f0323;
 }
 body{
-	background-image: url(reeses.jpg);
+	background-image: url(pastel.jpeg);
 	background-size: 100%;
+}
+
+img{
+	border-radius: 25px;
+}
+
+img:hover{
+	opacity: 0.75;
+}
+
+ul{
+	list-style-type:none;
+	background-color:#f5b7b1 ;
+	overflow: hidden;
+}
+li a{
+	float: left;
+	display: block;
+	width: 100px;
+	text-align: center;
+	padding: 15px 15px;
+	text-decoration: none;
+	color: #000000;
+}
+li a:hover{
+	background-color: #ff0000;
+}
+.active{
+	border-bottom: 2px solid #000;
 }
